@@ -70,6 +70,38 @@ The board uses double-sided placement: the MCU and pads on top, the radio and an
 
 > **Note:** this is a learning design that hasn't been flight-tested yet. Check the RF layout, matching network and ESP8285 clock circuit against the reference designs before you rely on it in the air.
 
+## Applications
+
+- Long-range, low-latency control link for FPV quads, wings and RC planes
+- Drop-in CRSF receiver for Betaflight, INAV and ArduPilot flight controllers
+- Learning RF PCB layout: 50 Ω antenna feed, ground stitching and LDO placement around a 2.4 GHz radio
+- Starting point for a custom ELRS receiver with your own form factor or connector
+
+## FAQ
+
+<details><summary><b>What is ExpressLRS?</b></summary>
+
+An open-source RC link built on Semtech LoRa radios (SX127x for 900 MHz, SX1280 for 2.4 GHz). It gives long range at packet rates up to 500 Hz or more, with very low latency.
+
+</details>
+
+<details><summary><b>Which flight controllers work with it?</b></summary>
+
+Any controller with a free UART that speaks CRSF: Betaflight, INAV, ArduPilot and PX4.
+
+</details>
+
+<details><summary><b>Can I flash official ELRS firmware?</b></summary>
+
+The ESP8285 + SX1280 pairing matches common commercial 2.4 GHz ELRS receivers, so ELRS targets for that hardware are the place to start. Check pin mapping before flashing.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ExpressLRS receiver** · **ELRS RX PCB** · **SX1280 receiver** · **ESP8285 receiver** · **2.4 GHz LoRa receiver** · **CRSF receiver** · **FPV receiver PCB** · **DIY ELRS** · **RC receiver KiCad** · **open source RC link**.
+
+
 ## Contributing
 
 RF folks: reviews of the matching network and layout are very welcome. [Open an issue](https://github.com/Prateek-elec/elrs-receiver-pcb/issues).
