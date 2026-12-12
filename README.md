@@ -13,6 +13,11 @@
 
 ---
 
+<p align="center">
+[![View PCB in browser](https://img.shields.io/badge/View_PCB-in_browser-6E40C9?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/elrs-receiver-pcb/blob/main/hardware/kicad/elrs_receiver.kicad_pcb)
+[![View schematic](https://img.shields.io/badge/View-schematic-0E7490?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/elrs-receiver-pcb/blob/main/hardware/kicad/elrs_receiver.kicad_sch)
+</p>
+
 ## Highlights
 
 - 📡 **2.4 GHz ExpressLRS:** the open RC link most FPV pilots fly today.
