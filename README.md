@@ -147,8 +147,8 @@ RF folks: reviews of the matching network and layout are very welcome. [Open an 
 
 Stars help other engineers find it. Questions or ideas? Open an [issue](https://github.com/Prateek-elec/elrs-receiver-pcb/issues).
 
-[![GitHub stars](https://img.shields.io/github/stars/Prateek-elec/elrs-receiver-pcb?style=social)](https://github.com/Prateek-elec/elrs-receiver-pcb/stargazers)
-[![Share on X](https://img.shields.io/badge/Share-on%20X-000000?style=flat-square&logo=x)](https://twitter.com/intent/tweet?text=Check%20out%20elrs-receiver-pcb%20by%20%40Prateek-elec%20on%20GitHub%20&url=https%3A//github.com/Prateek-elec/elrs-receiver-pcb)
+[![GitHub stars](https://img.shields.io/github/stars/Prateek-elec/elrs-receiver-pcb?style=social)](https://github.com/Prateek-elec/elrs-receiver-pcb)
+[![Share on X](https://img.shields.io/badge/Share-on%20X-000000?style=flat-square&logo=x)](https://twitter.com/intent/tweet?text=Check%20out%20elrs-receiver-pcb%20by%20Prateek%20Sarkar%20on%20GitHub%20&url=https%3A//github.com/Prateek-elec/elrs-receiver-pcb)
 [![Share on LinkedIn](https://img.shields.io/badge/Share-on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A//github.com/Prateek-elec/elrs-receiver-pcb)
 
 Designed by Prateek Sarkar, freelance PCB designer · [More projects](https://github.com/Prateek-elec)
